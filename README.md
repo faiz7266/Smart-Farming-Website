@@ -21,15 +21,13 @@ This project ties in with the broader concept of **smart farming (agriculture 4.
 - Resource scheduling and alerts (irrigation, fertilising, labour)  
 - Responsive front-end for mobile-friendly access  
 - Modular architecture: easy to extend with IoT/sensor integration  
-- (Optional) Weather API integration and analytics  
 
 ---
 
-## 🛠 Technologies Used  
-*(Adjust as per your actual stack)*  
+## 🛠 Technologies Used   
 - Front-end: HTML5, CSS3 / SCSS, JavaScript  
-- Back-end: PHP (or Node.js / Express)  
-- Database: MySQL / MariaDB  
+- Back-end: (Node.js / Express)  
+- Database: MySQL  
 - Optional: Weather API, Charting library for analytics  
 
 ---
